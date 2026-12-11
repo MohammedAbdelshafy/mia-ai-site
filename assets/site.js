@@ -596,7 +596,7 @@ waitlistSubmit.onclick = async () => {
   if (statusEl) statusEl.textContent = 'Sending your request…';
   let saved = false;
   const apiBase = window.MIA_CONFIG && typeof window.MIA_CONFIG.waitlistApiBase === 'string'
-    ? window.MIA_CONFIG.waitlistApiBase.replace(/\\/$/, '')
+    ? window.MIA_CONFIG.waitlistApiBase.replace(/[/]$/, '')
     : '';
   if (apiBase) {
     try {
